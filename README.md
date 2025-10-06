@@ -78,4 +78,3 @@ Estudiante de la Universidad Tecnológica de Panamá
 
 - **Curso:** Ingeniería Web
 - **Instructor del Laboratorio:** Ing. Irina Fong
-- **GitHub:** [@fernandojjq](https://github.com/fernandojjq)
